@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>私のホームページ</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f8ff;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #4CAF50;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            background-color: #333;
+        }
+        nav a {
+            color: white;
+            padding: 14px 20px;
+            display: inline-block;
+            text-decoration: none;
+        }
+        nav a:hover {
+            background-color: #ddd;
+            color: black;
+        }
+        main {
+            padding: 20px;
+        }
+        footer {
+            background-color: #4CAF50;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>アカトウのページようこそ！</h1>
+    </header>
+    <nav>
+        <a href="#">ホーム</a>
+        <a href="#">プロフィール</a>
+        <a href="#">お問い合わせ</a>
+    </nav>
+    <main>
+        <h2>自己紹介</h2>
+        <p>ここに自己紹介を書きます。趣味や好きなことなども書けます。</p>
+        <h2>最近の活動</h2>
+        <p>ここに最近の活動やニュースを書きます。</p>
+    </main>
+    <footer>
+        &copy; 2025 私のホームページ
+    </footer>
+</body>
+</html>
